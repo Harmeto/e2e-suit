@@ -1,0 +1,14 @@
+{
+  "name": "e2e-runner",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.41.0",
+    "@types/node": "^25.0.3",
+    "dotenv": "^16.4.0"
+  }
+}
